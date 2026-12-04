@@ -45,11 +45,6 @@
  
  If you don't have a custom URL set, use the numeric Steam64 ID.
  
- ## Wizard (Frontend)
- 
- Visit `https://YOUR_VERCEL_DOMAIN.vercel.app/` to use the interactive wizard. Enter your Steam ID, see a live preview, and copy the markdown code.
- 
- 
  ## API Reference
  
  ### `GET /api/card`
